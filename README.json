@@ -53,7 +53,7 @@
             "open_issues": 175,
             "owner": "yogeshojha",
             "repo": "rengine",
-            "stars": 8971,
+            "stars": 8973,
             "topics": [
               "bug-bounty",
               "bugbounty",
@@ -93,11 +93,11 @@
             "id": 658364446,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:29:34Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T11:04:42Z",
+            "open_issues": 4,
             "owner": "lissy93",
             "repo": "web-check",
-            "stars": 35690,
+            "stars": 35709,
             "topics": [
               "osint",
               "privacy",
@@ -410,7 +410,7 @@
             "open_issues": 2,
             "owner": "Alfredredbird",
             "repo": "tookie-osint",
-            "stars": 3238,
+            "stars": 3242,
             "topics": [
               "cyber-security",
               "cybersecurity",
@@ -495,7 +495,7 @@
             "open_issues": 1,
             "owner": "AnonCatalyst",
             "repo": "Ominis-OSINT",
-            "stars": 661,
+            "stars": 662,
             "topics": [
               "finder",
               "forensics",
@@ -656,7 +656,7 @@
             "open_issues": 6,
             "owner": "CScorza",
             "repo": "OSINT-FORENSICS-MOBILE",
-            "stars": 714,
+            "stars": 715,
             "topics": [
               "forensics",
               "forensics-data",
@@ -774,7 +774,7 @@
             "open_issues": 13,
             "owner": "OhShINT",
             "repo": "ohshint.gitbook.io",
-            "stars": 984,
+            "stars": 985,
             "topics": [
               "corpint",
               "dnint",
@@ -822,7 +822,7 @@
             "open_issues": 37,
             "owner": "cloudtracer",
             "repo": "ThreatPinchLookup",
-            "stars": 392,
+            "stars": 393,
             "topics": [
               "alienvault",
               "censys",
@@ -1065,7 +1065,7 @@
             "open_issues": 27,
             "owner": "qeeqbox",
             "repo": "social-analyzer",
-            "stars": 24650,
+            "stars": 24653,
             "topics": [
               "analysis",
               "analyzer",
@@ -1218,7 +1218,7 @@
             "open_issues": 12,
             "owner": "m8sec",
             "repo": "CrossLinked",
-            "stars": 1658,
+            "stars": 1660,
             "topics": [
               "enumeration",
               "linkedin-scraper",
@@ -1254,7 +1254,7 @@
             "open_issues": 0,
             "owner": "kennbroorg",
             "repo": "iKy",
-            "stars": 994,
+            "stars": 995,
             "topics": [
               "email",
               "github",
@@ -1298,11 +1298,11 @@
             "id": 468957086,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T02:44:28Z",
-            "open_issues": 41,
+            "last_commit": "2026-12-02T02:53:53Z",
+            "open_issues": 39,
             "owner": "blacklanternsecurity",
             "repo": "bbot",
-            "stars": 11382,
+            "stars": 11413,
             "topics": [
               "asm",
               "attack-surface-management",
@@ -1549,7 +1549,7 @@
             "open_issues": 0,
             "owner": "vadimkantorov",
             "repo": "natudump",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "legifrance",
               "osint",
@@ -1581,7 +1581,7 @@
             "open_issues": 16,
             "owner": "antoniaci",
             "repo": "blackbird",
-            "stars": 10362,
+            "stars": 10382,
             "topics": [
               "cybersecurity",
               "osint",
@@ -1609,7 +1609,7 @@
             "id": 504592758,
             "language": "Python",
             "license": "EUPL-1.2",
-            "last_commit": "2026-11-30T19:41:20Z",
+            "last_commit": "2026-12-02T03:25:58Z",
             "open_issues": 0,
             "owner": "privtools",
             "repo": "ransomposts",
@@ -1645,7 +1645,7 @@
             "open_issues": 49,
             "owner": "prose-intelligence-ltd",
             "repo": "Telepathy-Community",
-            "stars": 1271,
+            "stars": 1272,
             "topics": [
               "owner-al"
             ]
@@ -1743,7 +1743,7 @@
             "open_issues": 79,
             "owner": "mxrch",
             "repo": "GHunt",
-            "stars": 19930,
+            "stars": 19937,
             "topics": [
               "google",
               "hideandsec",
@@ -1902,7 +1902,7 @@
             "open_issues": 4,
             "owner": "AzizKpln",
             "repo": "Gokboru_Intel",
-            "stars": 2159,
+            "stars": 2160,
             "topics": [
               "advanced",
               "advanced-osint-tool",
@@ -2058,7 +2058,7 @@
             "open_issues": 425,
             "owner": "smicallef",
             "repo": "spiderfoot",
-            "stars": 25142,
+            "stars": 25184,
             "topics": [
               "attacksurface",
               "cti",
@@ -2158,7 +2158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:10:00.559Z",
+    "last_updated": "2026-12-02T11:57:45.397Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕵️ OSINT Tools for gathering information and actions forensics 🕵️ ",
